@@ -10,10 +10,10 @@ function Home() {
         <p className="mt-2 text-lg text-ink-soft">Financial statements</p>
       </header>
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
-        Kissena Baked Goods is a bakery in{" "}
-        <a href="https://en.wikipedia.org/wiki/Astoria,_Queens"
-          target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
-          Astoria, Queens, New York
+        Kissena Baked Goods is a bakery in Astoria, Queens, New York. {" "}
+        <a href="https://db-sales-delta.vercel.app/"
+          target="_blank" rel="noopener noreferrer" className="underline">
+          DB Sales
         </a>. It sells a wholesale line and accepts custom cake orders, including weddings.
         {" "}<span>(The location link opens a new tab.)</span>
       </p>
